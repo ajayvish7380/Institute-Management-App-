@@ -1,0 +1,548 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		381BBA6C2F347C3200A45F4D /* AdminBatchStudentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 381BBA6B2F347C3200A45F4D /* AdminBatchStudentsViewController.swift */; };
+		381BBA6E2F347ED000A45F4D /* AdminSelectStudentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 381BBA6D2F347ED000A45F4D /* AdminSelectStudentsViewController.swift */; };
+		383FB60D2F0BBA0100A443B8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB60C2F0BBA0100A443B8 /* AppDelegate.swift */; };
+		383FB60F2F0BBA0100A443B8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB60E2F0BBA0100A443B8 /* SceneDelegate.swift */; };
+		383FB6142F0BBA0100A443B8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 383FB6122F0BBA0100A443B8 /* Main.storyboard */; };
+		383FB6162F0BBA0400A443B8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 383FB6152F0BBA0400A443B8 /* Assets.xcassets */; };
+		383FB6192F0BBA0400A443B8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 383FB6172F0BBA0400A443B8 /* LaunchScreen.storyboard */; };
+		383FB6212F0BBA6700A443B8 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB6202F0BBA6700A443B8 /* LoginViewController.swift */; };
+		383FB6232F0BBAA800A443B8 /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB6222F0BBAA800A443B8 /* UserRole.swift */; };
+		383FB6272F0CF0B300A443B8 /* AdminTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB6262F0CF0B300A443B8 /* AdminTabBarController.swift */; };
+		383FB62F2F0CF4B500A443B8 /* Admin.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 383FB62E2F0CF4B500A443B8 /* Admin.storyboard */; };
+		383FB6312F0CFC3800A443B8 /* Trainer.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 383FB6302F0CFC3800A443B8 /* Trainer.storyboard */; };
+		383FB6332F0CFCDF00A443B8 /* TrainerTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB6322F0CFCDF00A443B8 /* TrainerTabBarController.swift */; };
+		383FB6352F0CFD3100A443B8 /* Student.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 383FB6342F0CFD3100A443B8 /* Student.storyboard */; };
+		383FB6372F0CFD9A00A443B8 /* StudentTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383FB6362F0CFD9A00A443B8 /* StudentTabBarController.swift */; };
+		3855CB2A2F31CDAF00646F26 /* AdminAddStudentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB292F31CDAF00646F26 /* AdminAddStudentViewController.swift */; };
+		3855CB2C2F31DD0400646F26 /* AdminStudentDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB2B2F31DD0400646F26 /* AdminStudentDetailViewController.swift */; };
+		3855CB2E2F31E3B300646F26 /* AdminEditStudentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB2D2F31E3B300646F26 /* AdminEditStudentViewController.swift */; };
+		3855CB302F32537E00646F26 /* AdminInactiveStudentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB2F2F32537E00646F26 /* AdminInactiveStudentsViewController.swift */; };
+		3855CB322F3269C600646F26 /* InactiveStudentCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB312F3269C600646F26 /* InactiveStudentCell.swift */; };
+		3855CB3B2F3330C500646F26 /* Batch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB3A2F3330C500646F26 /* Batch.swift */; };
+		3855CB3D2F33311F00646F26 /* AdminAddBatchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB3C2F33311F00646F26 /* AdminAddBatchViewController.swift */; };
+		3855CB3F2F33552600646F26 /* BatchTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB3E2F33552600646F26 /* BatchTableViewCell.swift */; };
+		3855CB412F335AE000646F26 /* AdminCompletedBatchesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3855CB402F335AE000646F26 /* AdminCompletedBatchesViewController.swift */; };
+		38C7458E2F2CBCF60052112F /* AdminDashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38C7458D2F2CBCF60052112F /* AdminDashboardViewController.swift */; };
+		38C745902F2CBD130052112F /* AdminManagementViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38C7458F2F2CBD130052112F /* AdminManagementViewController.swift */; };
+		38C745922F2CBD2A0052112F /* AdminPlacementsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38C745912F2CBD2A0052112F /* AdminPlacementsViewController.swift */; };
+		38C745942F2CBD3E0052112F /* AdminFeesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38C745932F2CBD3E0052112F /* AdminFeesViewController.swift */; };
+		38CAE7D32F2CD8CD00E5D8FB /* AdminManagementCellTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7D22F2CD8CD00E5D8FB /* AdminManagementCellTableViewCell.swift */; };
+		38CAE7D52F2D061B00E5D8FB /* AdminStudentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7D42F2D061B00E5D8FB /* AdminStudentsViewController.swift */; };
+		38CAE7D72F2D063600E5D8FB /* AdminTrainersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7D62F2D063600E5D8FB /* AdminTrainersViewController.swift */; };
+		38CAE7D92F2D065300E5D8FB /* AdminCoursesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7D82F2D065300E5D8FB /* AdminCoursesViewController.swift */; };
+		38CAE7DB2F2D066A00E5D8FB /* AdminBatchesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7DA2F2D066A00E5D8FB /* AdminBatchesViewController.swift */; };
+		38CAE7DD2F2D095400E5D8FB /* AdminPlacementCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7DC2F2D095400E5D8FB /* AdminPlacementCell.swift */; };
+		38CAE7DF2F2D12B900E5D8FB /* AdminFeesCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7DE2F2D12B900E5D8FB /* AdminFeesCell.swift */; };
+		38CAE7E12F2D25F700E5D8FB /* TrainerDashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7E02F2D25F700E5D8FB /* TrainerDashboardViewController.swift */; };
+		38CAE7E32F2D261500E5D8FB /* TrainerBatchesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7E22F2D261500E5D8FB /* TrainerBatchesViewController.swift */; };
+		38CAE7E52F2D263100E5D8FB /* TrainerStudentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7E42F2D263100E5D8FB /* TrainerStudentsViewController.swift */; };
+		38CAE7E72F2D264700E5D8FB /* TrainerProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38CAE7E62F2D264700E5D8FB /* TrainerProfileViewController.swift */; };
+		38E0BDAB2F22A25F00F99127 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 38E0BDAA2F22A25F00F99127 /* GoogleService-Info.plist */; };
+		38E0BDAE2F22A45A00F99127 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 38E0BDAD2F22A45A00F99127 /* FirebaseAuth */; };
+		38E0BDB02F22A45A00F99127 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 38E0BDAF2F22A45A00F99127 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		381BBA6B2F347C3200A45F4D /* AdminBatchStudentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminBatchStudentsViewController.swift; sourceTree = "<group>"; };
+		381BBA6D2F347ED000A45F4D /* AdminSelectStudentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSelectStudentsViewController.swift; sourceTree = "<group>"; };
+		383FB6092F0BBA0100A443B8 /* R_Logixx.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = R_Logixx.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		383FB60C2F0BBA0100A443B8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		383FB60E2F0BBA0100A443B8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		383FB6132F0BBA0100A443B8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		383FB6152F0BBA0400A443B8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		383FB6182F0BBA0400A443B8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		383FB61A2F0BBA0400A443B8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		383FB6202F0BBA6700A443B8 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		383FB6222F0BBAA800A443B8 /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		383FB6262F0CF0B300A443B8 /* AdminTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTabBarController.swift; sourceTree = "<group>"; };
+		383FB62E2F0CF4B500A443B8 /* Admin.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Admin.storyboard; sourceTree = "<group>"; };
+		383FB6302F0CFC3800A443B8 /* Trainer.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Trainer.storyboard; sourceTree = "<group>"; };
+		383FB6322F0CFCDF00A443B8 /* TrainerTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerTabBarController.swift; sourceTree = "<group>"; };
+		383FB6342F0CFD3100A443B8 /* Student.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Student.storyboard; sourceTree = "<group>"; };
+		383FB6362F0CFD9A00A443B8 /* StudentTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentTabBarController.swift; sourceTree = "<group>"; };
+		3855CB292F31CDAF00646F26 /* AdminAddStudentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAddStudentViewController.swift; sourceTree = "<group>"; };
+		3855CB2B2F31DD0400646F26 /* AdminStudentDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminStudentDetailViewController.swift; sourceTree = "<group>"; };
+		3855CB2D2F31E3B300646F26 /* AdminEditStudentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminEditStudentViewController.swift; sourceTree = "<group>"; };
+		3855CB2F2F32537E00646F26 /* AdminInactiveStudentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminInactiveStudentsViewController.swift; sourceTree = "<group>"; };
+		3855CB312F3269C600646F26 /* InactiveStudentCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InactiveStudentCell.swift; sourceTree = "<group>"; };
+		3855CB3A2F3330C500646F26 /* Batch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Batch.swift; sourceTree = "<group>"; };
+		3855CB3C2F33311F00646F26 /* AdminAddBatchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAddBatchViewController.swift; sourceTree = "<group>"; };
+		3855CB3E2F33552600646F26 /* BatchTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatchTableViewCell.swift; sourceTree = "<group>"; };
+		3855CB402F335AE000646F26 /* AdminCompletedBatchesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminCompletedBatchesViewController.swift; sourceTree = "<group>"; };
+		38C7458D2F2CBCF60052112F /* AdminDashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardViewController.swift; sourceTree = "<group>"; };
+		38C7458F2F2CBD130052112F /* AdminManagementViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminManagementViewController.swift; sourceTree = "<group>"; };
+		38C745912F2CBD2A0052112F /* AdminPlacementsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPlacementsViewController.swift; sourceTree = "<group>"; };
+		38C745932F2CBD3E0052112F /* AdminFeesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminFeesViewController.swift; sourceTree = "<group>"; };
+		38CAE7D22F2CD8CD00E5D8FB /* AdminManagementCellTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminManagementCellTableViewCell.swift; sourceTree = "<group>"; };
+		38CAE7D42F2D061B00E5D8FB /* AdminStudentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminStudentsViewController.swift; sourceTree = "<group>"; };
+		38CAE7D62F2D063600E5D8FB /* AdminTrainersViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTrainersViewController.swift; sourceTree = "<group>"; };
+		38CAE7D82F2D065300E5D8FB /* AdminCoursesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminCoursesViewController.swift; sourceTree = "<group>"; };
+		38CAE7DA2F2D066A00E5D8FB /* AdminBatchesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminBatchesViewController.swift; sourceTree = "<group>"; };
+		38CAE7DC2F2D095400E5D8FB /* AdminPlacementCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPlacementCell.swift; sourceTree = "<group>"; };
+		38CAE7DE2F2D12B900E5D8FB /* AdminFeesCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminFeesCell.swift; sourceTree = "<group>"; };
+		38CAE7E02F2D25F700E5D8FB /* TrainerDashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerDashboardViewController.swift; sourceTree = "<group>"; };
+		38CAE7E22F2D261500E5D8FB /* TrainerBatchesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerBatchesViewController.swift; sourceTree = "<group>"; };
+		38CAE7E42F2D263100E5D8FB /* TrainerStudentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerStudentsViewController.swift; sourceTree = "<group>"; };
+		38CAE7E62F2D264700E5D8FB /* TrainerProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainerProfileViewController.swift; sourceTree = "<group>"; };
+		38E0BDAA2F22A25F00F99127 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		383FB6062F0BBA0100A443B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38E0BDAE2F22A45A00F99127 /* FirebaseAuth in Frameworks */,
+				38E0BDB02F22A45A00F99127 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		383FB6002F0BBA0100A443B8 = {
+			isa = PBXGroup;
+			children = (
+				383FB60B2F0BBA0100A443B8 /* R_Logixx */,
+				383FB60A2F0BBA0100A443B8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		383FB60A2F0BBA0100A443B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				383FB6092F0BBA0100A443B8 /* R_Logixx.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		383FB60B2F0BBA0100A443B8 /* R_Logixx */ = {
+			isa = PBXGroup;
+			children = (
+				3855CB332F3328CD00646F26 /* activeBatch */,
+				3855CB282F31CD7000646F26 /* adminMofication */,
+				383FB60C2F0BBA0100A443B8 /* AppDelegate.swift */,
+				383FB60E2F0BBA0100A443B8 /* SceneDelegate.swift */,
+				383FB6122F0BBA0100A443B8 /* Main.storyboard */,
+				383FB62E2F0CF4B500A443B8 /* Admin.storyboard */,
+				38C7458D2F2CBCF60052112F /* AdminDashboardViewController.swift */,
+				38C7458F2F2CBD130052112F /* AdminManagementViewController.swift */,
+				38CAE7D62F2D063600E5D8FB /* AdminTrainersViewController.swift */,
+				38C745932F2CBD3E0052112F /* AdminFeesViewController.swift */,
+				38CAE7D82F2D065300E5D8FB /* AdminCoursesViewController.swift */,
+				38C745912F2CBD2A0052112F /* AdminPlacementsViewController.swift */,
+				383FB6302F0CFC3800A443B8 /* Trainer.storyboard */,
+				38CAE7E02F2D25F700E5D8FB /* TrainerDashboardViewController.swift */,
+				38CAE7E22F2D261500E5D8FB /* TrainerBatchesViewController.swift */,
+				38CAE7E42F2D263100E5D8FB /* TrainerStudentsViewController.swift */,
+				38CAE7E62F2D264700E5D8FB /* TrainerProfileViewController.swift */,
+				383FB6342F0CFD3100A443B8 /* Student.storyboard */,
+				383FB6202F0BBA6700A443B8 /* LoginViewController.swift */,
+				383FB6262F0CF0B300A443B8 /* AdminTabBarController.swift */,
+				383FB6322F0CFCDF00A443B8 /* TrainerTabBarController.swift */,
+				383FB6362F0CFD9A00A443B8 /* StudentTabBarController.swift */,
+				383FB6222F0BBAA800A443B8 /* UserRole.swift */,
+				38CAE7D22F2CD8CD00E5D8FB /* AdminManagementCellTableViewCell.swift */,
+				38CAE7DC2F2D095400E5D8FB /* AdminPlacementCell.swift */,
+				38CAE7DE2F2D12B900E5D8FB /* AdminFeesCell.swift */,
+				383FB6152F0BBA0400A443B8 /* Assets.xcassets */,
+				383FB6172F0BBA0400A443B8 /* LaunchScreen.storyboard */,
+				383FB61A2F0BBA0400A443B8 /* Info.plist */,
+				38E0BDAA2F22A25F00F99127 /* GoogleService-Info.plist */,
+			);
+			path = R_Logixx;
+			sourceTree = "<group>";
+		};
+		3855CB282F31CD7000646F26 /* adminMofication */ = {
+			isa = PBXGroup;
+			children = (
+				38CAE7D42F2D061B00E5D8FB /* AdminStudentsViewController.swift */,
+				3855CB292F31CDAF00646F26 /* AdminAddStudentViewController.swift */,
+				3855CB2B2F31DD0400646F26 /* AdminStudentDetailViewController.swift */,
+				3855CB2D2F31E3B300646F26 /* AdminEditStudentViewController.swift */,
+				3855CB2F2F32537E00646F26 /* AdminInactiveStudentsViewController.swift */,
+				3855CB312F3269C600646F26 /* InactiveStudentCell.swift */,
+			);
+			path = adminMofication;
+			sourceTree = "<group>";
+		};
+		3855CB332F3328CD00646F26 /* activeBatch */ = {
+			isa = PBXGroup;
+			children = (
+				3855CB3A2F3330C500646F26 /* Batch.swift */,
+				38CAE7DA2F2D066A00E5D8FB /* AdminBatchesViewController.swift */,
+				3855CB3C2F33311F00646F26 /* AdminAddBatchViewController.swift */,
+				3855CB3E2F33552600646F26 /* BatchTableViewCell.swift */,
+				3855CB402F335AE000646F26 /* AdminCompletedBatchesViewController.swift */,
+				381BBA6B2F347C3200A45F4D /* AdminBatchStudentsViewController.swift */,
+				381BBA6D2F347ED000A45F4D /* AdminSelectStudentsViewController.swift */,
+			);
+			path = activeBatch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		383FB6082F0BBA0100A443B8 /* R_Logixx */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 383FB61D2F0BBA0400A443B8 /* Build configuration list for PBXNativeTarget "R_Logixx" */;
+			buildPhases = (
+				383FB6052F0BBA0100A443B8 /* Sources */,
+				383FB6062F0BBA0100A443B8 /* Frameworks */,
+				383FB6072F0BBA0100A443B8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = R_Logixx;
+			packageProductDependencies = (
+				38E0BDAD2F22A45A00F99127 /* FirebaseAuth */,
+				38E0BDAF2F22A45A00F99127 /* FirebaseFirestore */,
+			);
+			productName = R_Logixx;
+			productReference = 383FB6092F0BBA0100A443B8 /* R_Logixx.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		383FB6012F0BBA0100A443B8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					383FB6082F0BBA0100A443B8 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = 383FB6042F0BBA0100A443B8 /* Build configuration list for PBXProject "R_Logixx" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 383FB6002F0BBA0100A443B8;
+			packageReferences = (
+				38E0BDAC2F22A45A00F99127 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 383FB60A2F0BBA0100A443B8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				383FB6082F0BBA0100A443B8 /* R_Logixx */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		383FB6072F0BBA0100A443B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				383FB6312F0CFC3800A443B8 /* Trainer.storyboard in Resources */,
+				383FB62F2F0CF4B500A443B8 /* Admin.storyboard in Resources */,
+				383FB6192F0BBA0400A443B8 /* LaunchScreen.storyboard in Resources */,
+				383FB6162F0BBA0400A443B8 /* Assets.xcassets in Resources */,
+				383FB6142F0BBA0100A443B8 /* Main.storyboard in Resources */,
+				383FB6352F0CFD3100A443B8 /* Student.storyboard in Resources */,
+				38E0BDAB2F22A25F00F99127 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		383FB6052F0BBA0100A443B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38CAE7D92F2D065300E5D8FB /* AdminCoursesViewController.swift in Sources */,
+				383FB6212F0BBA6700A443B8 /* LoginViewController.swift in Sources */,
+				38C7458E2F2CBCF60052112F /* AdminDashboardViewController.swift in Sources */,
+				3855CB2C2F31DD0400646F26 /* AdminStudentDetailViewController.swift in Sources */,
+				38CAE7E32F2D261500E5D8FB /* TrainerBatchesViewController.swift in Sources */,
+				381BBA6C2F347C3200A45F4D /* AdminBatchStudentsViewController.swift in Sources */,
+				38CAE7E72F2D264700E5D8FB /* TrainerProfileViewController.swift in Sources */,
+				381BBA6E2F347ED000A45F4D /* AdminSelectStudentsViewController.swift in Sources */,
+				3855CB3B2F3330C500646F26 /* Batch.swift in Sources */,
+				383FB60D2F0BBA0100A443B8 /* AppDelegate.swift in Sources */,
+				38CAE7DF2F2D12B900E5D8FB /* AdminFeesCell.swift in Sources */,
+				3855CB322F3269C600646F26 /* InactiveStudentCell.swift in Sources */,
+				383FB6232F0BBAA800A443B8 /* UserRole.swift in Sources */,
+				383FB6332F0CFCDF00A443B8 /* TrainerTabBarController.swift in Sources */,
+				3855CB3F2F33552600646F26 /* BatchTableViewCell.swift in Sources */,
+				383FB6372F0CFD9A00A443B8 /* StudentTabBarController.swift in Sources */,
+				3855CB2E2F31E3B300646F26 /* AdminEditStudentViewController.swift in Sources */,
+				38C745922F2CBD2A0052112F /* AdminPlacementsViewController.swift in Sources */,
+				383FB6272F0CF0B300A443B8 /* AdminTabBarController.swift in Sources */,
+				38CAE7DD2F2D095400E5D8FB /* AdminPlacementCell.swift in Sources */,
+				3855CB302F32537E00646F26 /* AdminInactiveStudentsViewController.swift in Sources */,
+				38CAE7D52F2D061B00E5D8FB /* AdminStudentsViewController.swift in Sources */,
+				38CAE7DB2F2D066A00E5D8FB /* AdminBatchesViewController.swift in Sources */,
+				38CAE7E52F2D263100E5D8FB /* TrainerStudentsViewController.swift in Sources */,
+				38C745942F2CBD3E0052112F /* AdminFeesViewController.swift in Sources */,
+				3855CB2A2F31CDAF00646F26 /* AdminAddStudentViewController.swift in Sources */,
+				3855CB412F335AE000646F26 /* AdminCompletedBatchesViewController.swift in Sources */,
+				38C745902F2CBD130052112F /* AdminManagementViewController.swift in Sources */,
+				3855CB3D2F33311F00646F26 /* AdminAddBatchViewController.swift in Sources */,
+				38CAE7D32F2CD8CD00E5D8FB /* AdminManagementCellTableViewCell.swift in Sources */,
+				38CAE7E12F2D25F700E5D8FB /* TrainerDashboardViewController.swift in Sources */,
+				38CAE7D72F2D063600E5D8FB /* AdminTrainersViewController.swift in Sources */,
+				383FB60F2F0BBA0100A443B8 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		383FB6122F0BBA0100A443B8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				383FB6132F0BBA0100A443B8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		383FB6172F0BBA0400A443B8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				383FB6182F0BBA0400A443B8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		383FB61B2F0BBA0400A443B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		383FB61C2F0BBA0400A443B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		383FB61E2F0BBA0400A443B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = R_Logixx/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rlogixx.rlogixx;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		383FB61F2F0BBA0400A443B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = R_Logixx/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rlogixx.rlogixx;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		383FB6042F0BBA0100A443B8 /* Build configuration list for PBXProject "R_Logixx" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				383FB61B2F0BBA0400A443B8 /* Debug */,
+				383FB61C2F0BBA0400A443B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		383FB61D2F0BBA0400A443B8 /* Build configuration list for PBXNativeTarget "R_Logixx" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				383FB61E2F0BBA0400A443B8 /* Debug */,
+				383FB61F2F0BBA0400A443B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		38E0BDAC2F22A45A00F99127 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		38E0BDAD2F22A45A00F99127 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 38E0BDAC2F22A45A00F99127 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		38E0BDAF2F22A45A00F99127 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 38E0BDAC2F22A45A00F99127 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 383FB6012F0BBA0100A443B8 /* Project object */;
+}
